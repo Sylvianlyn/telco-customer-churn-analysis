@@ -52,3 +52,10 @@ Added an SQL query that trim out extra space from all column in the telco datase
 noticed that most of the data set were in text format except the Tenure, Monthly Charges and Total charges. Since SENIOR CITIZEN will need to be converted to yes/no. I changed the (0,1) to (No, Yes) and also the Tenure, Monthly and Total charges to numeric values.
 
 <img width="496" height="467" alt="image" src="https://github.com/user-attachments/assets/5d30ead1-4ede-459e-a994-a07f8bb4badb" />
+
+# Adding New Column Tenure Group From Tenure column
+
+The tenure column contains the number of months each client has stayed with them with the highest was 72 months. Added an IF query conditional statement, that grouped the months from 1–12 months as “Short”, 12–24 months as “Intermediate” and 24 months and above as “Long” And named the new column as Tenure Group. Note: Using If Conditional statement on sql, we need to disable the SQL Safe mode temporary then reset back after running our code. 
+
+
+<img width="962" height="504" alt="image" src="https://github.com/user-attachments/assets/c9640880-33d1-4d53-a16b-36192f4e0e1a" />
