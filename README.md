@@ -76,3 +76,20 @@ EDA techniques are applied to gain insights into the dataset, identify patterns,
 For a better understanding of the data distribution, i performed a descriptive summary statistics for numerical columns using MYSQL query. Since the Total Charges column is a numerical column, i replace it with 0 so has to help my calculation rather than deleting it and reducing my rows. The zero used is an assumed value based on the customers' zero tenure, and not as an independently verified billing amount. the query code  for the image below can be obtained from descriptive statistics.sql file.
 
 <img width="541" height="317" alt="image" src="https://github.com/user-attachments/assets/4319e7a4-2116-47d3-9603-32c83651f4dc" />
+
+# SQL Analysis
+
+The analysis was conducted using MySQL queries, including:
+•	SELECT and WHERE for data retrieval and filtering.
+•	COUNT() and SUM() for customer counts.
+•	AVG() for average monthly and total charges.
+•	GROUP BY for segment-based analysis.
+•	ORDER BY for sorting analytical results.
+•	IF() for conditional calculations.
+•	ROUND() for numerical presentation.
+•	Subqueries and aggregate functions for percentage calculations.
+
+# Data Analysis
+
+In this data interpretation “NO” means customer “Stayed” while “YES” means “Churn/Leave” and deriving Insights on this dataset was performed using MYSQL queries and excel for the dashboard. 
+
