@@ -34,3 +34,6 @@ MODIFY TotalCharges DECIMAL(10, 2);
 SET SQL_SAFE_UPDATES = 1;
 
 -- However, i reset my safe update after completing all my data cleaning, replacing and transforming.
+ 
+-- I replaced Null values with 0.00 and altering the datatype to decimal helps maintain numerical consistency in the column and prevent problem when performing numerical and descriptive calculations. 
+-- This also help to ensure proper data type conversion, retain all customer records rather than deleting the 11 rows and support accurate data processing.
