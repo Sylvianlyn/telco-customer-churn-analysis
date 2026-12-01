@@ -59,3 +59,11 @@ The tenure column contains the number of months each client has stayed with them
 
 
 <img width="962" height="504" alt="image" src="https://github.com/user-attachments/assets/c9640880-33d1-4d53-a16b-36192f4e0e1a" />
+
+# Updating Contract Column
+
+Change the Contract Column from  Month-month to 'Monthly', One year to 'Annually', Two year to 'Biannually' using the Replace query function in MYSQL. 
+
+
+<img width="1022" height="392" alt="image" src="https://github.com/user-attachments/assets/c7fb8d06-0016-4269-8a36-04ef9669aaa0" />
+
