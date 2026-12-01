@@ -27,9 +27,9 @@ The objectives of this project are to: Examine the overall customer churn and re
 
 The dataset is a CSV file which contains a table entailing 7043 rows and 21 columns with a target variable, Churn, indicating whether a customer left the company (Yes) or remained with the company (No). The data was gotten from the Kaggle site https://www.kaggle.com/datasets/blastchar/telco-customer-churn
 
-# Exploratory Data Analysis (EDA)
+# Data Cleaning And Preparation
 
-EDA techniques are applied to gain insights into the dataset, identify patterns, and understand the distribution of variables.
+My data preparation was performed in MYSQL with the following steps below.
 
 # Checking for Missing Rows or Blanks 
 
@@ -67,3 +67,12 @@ Change the Contract Column from  Month-month to 'Monthly', One year to 'Annually
 
 <img width="1022" height="392" alt="image" src="https://github.com/user-attachments/assets/c7fb8d06-0016-4269-8a36-04ef9669aaa0" />
 
+# Exploratory Data Analysis (EDA)
+
+EDA techniques are applied to gain insights into the dataset, identify patterns, and understand the distribution of variables.
+
+# Descriptive Statistics Analysis
+
+For a better understanding of the data distribution, i performed a descriptive summary statistics for numerical columns using MYSQL query. Since the Total Charges column is a numerical column, i replace it with 0 so has to help my calculation rather than deleting it and reducing my rows. The zero used is an assumed value based on the customers' zero tenure, and not as an independently verified billing amount. the query code  for the image below can be obtained from descriptive statistics.sql file.
+
+<img width="541" height="317" alt="image" src="https://github.com/user-attachments/assets/4319e7a4-2116-47d3-9603-32c83651f4dc" />
