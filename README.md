@@ -30,3 +30,5 @@ The dataset is a CSV file which contains a table entailing 7043 rows and 21 colu
 # Exploratory Data Analysis (EDA)
 
 EDA techniques are applied to gain insights into the dataset, identify patterns, and understand the distribution of variables.
+
+# Checking fot Missing Rows or Blanks 
