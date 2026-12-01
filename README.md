@@ -33,6 +33,10 @@ EDA techniques are applied to gain insights into the dataset, identify patterns,
 
 # Checking for Missing Rows or Blanks 
 
-Added an SQL queries to handle null values in Total Charges column, replaced them with 0.00 and altering the datatype to decimal and confirming that blank has been replaced.
+During data cleaning using SQL queries to handle null values in Total Charges column. I identified 11 blank values in the Total Charges column during and realized these records belonged to customers with zero months of tenure.  Replaced them with 0.00 and altering the datatype to decimal so as to maintain numerical consistency in the column and prevent problem when performing numerical and descriptive calculations. This also help to ensure proper data type conversion, retain all customer records rather than deleting the 11 rows and support accurate data processing. 
 
 <img width="626" height="447" alt="image" src="https://github.com/user-attachments/assets/37ba66d6-c9dc-4966-9802-dfb6f0640c65" />
+
+# Checking for Duplicates Columns and Values
+
+Added an sql query to check for the customerID column for any reoccurring values and get rid of them because customerID must be unique in this case.
