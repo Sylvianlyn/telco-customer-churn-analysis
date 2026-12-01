@@ -1,5 +1,5 @@
-# Telcom-Customer-Churn-Analysis
-A Telcom Customer Churn Analysis project that explores customer churn and retention patterns in telecommunication company using MYSQL for data cleaning, transformation and exploratory data analysis, with Microsoft Excel used exclusively for dashboard creation and data visualization. 
+# Telco-Customer-Churn-Analysis
+A Telco Customer Churn Analysis project that explores customer churn and retention patterns in telecommunication company using MYSQL for data cleaning, transformation and exploratory data analysis, with Microsoft Excel used exclusively for dashboard creation and data visualization. 
 
 <img width="1150" height="648" alt="image" src="https://github.com/user-attachments/assets/7943acf9-7eef-47b7-95db-ff319ecb7771" />
 
@@ -31,4 +31,8 @@ The dataset is a CSV file which contains a table entailing 7043 rows and 21 colu
 
 EDA techniques are applied to gain insights into the dataset, identify patterns, and understand the distribution of variables.
 
-# Checking fot Missing Rows or Blanks 
+# Checking for Missing Rows or Blanks 
+
+Added an SQL queries to handle null values in Total Charges column, replaced them with 0.00 and altering the datatype to decimal and confirming that blank has been replaced.
+
+<img width="626" height="447" alt="image" src="https://github.com/user-attachments/assets/37ba66d6-c9dc-4966-9802-dfb6f0640c65" />
