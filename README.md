@@ -1,12 +1,32 @@
 # Telcom-Customer-Churn-Analysis
 A Telcom Customer Churn Analysis project that explores customer churn and retention patterns in telecommunication company using MYSQL for data cleaning, transformation and exploratory data analysis, with Microsoft Excel used exclusively for dashboard creation and data visualization. 
+
 <img width="1150" height="648" alt="image" src="https://github.com/user-attachments/assets/7943acf9-7eef-47b7-95db-ff319ecb7771" />
 
 # Introduction
 
 Customer retention is an important factor in the success of any telecommunications business and understanding why customers leaves, helps businesses and stakeholders to identify the potential risks, improve customer satisfaction, and develop effective retention strategies.
 The dataset contains information about Customers who left within the last month and the column is called Churn.
-Secondly, Services that each customer has signed up for like phone, multiple lines, internet, online security, online backup, device protection, tech support, and streaming TV and movies.
-Thirdly, Customer account information on how long they have been a customer, what is their contract, payment method, paperless billing, monthly charges, and total charges for each customers.
-And finaly Demographic info about customers, gender, age range, and if they have partners and dependents. 
+• Services that each customer has signed up for like phone, multiple lines, internet, online security, online backup, device protection, tech support, and streaming TV and movies.
+• Customer account information on how long they have been a customer, what is their contract, payment method, paperless billing, monthly charges, and total charges for each customers.
+• Demographic info about customers, gender, age range, and if they have partners and dependents. 
 This project explores customer churn and its analysis focuses on customer demographics, account information, subscribed services, contract types, payment methods, tenure, and monthly charges to identify patterns associated with customer churn.
+
+# Objectives
+
+The objectives of this project are to: Examine the overall customer churn and retention rates.
+•	Identify customer groups with higher churn rates.
+•	Investigate the relationship between contract types and customer churn.
+•	Analyse churn patterns across payment methods and subscribed services.
+•	Explore how customer tenure relates to churn.
+•	Compare the average monthly charges of churned and retained customers.
+•	Present key findings through Excel dashboard.
+•	Provide data-driven recommendations that could help improve customer retention.
+
+# Dataset Source
+
+The dataset is a CSV file which contains a table entailing 7043 rows and 21 columns with a target variable, Churn, indicating whether a customer left the company (Yes) or remained with the company (No). The data was gotten from the Kaggle site https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
+# Exploratory Data Analysis (EDA)
+
+EDA techniques are applied to gain insights into the dataset, identify patterns, and understand the distribution of variables.
