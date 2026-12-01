@@ -46,3 +46,9 @@ Added an sql query to check for the customerID column for any reoccurring values
 Added an SQL query that trim out extra space from all column in the telco dataset. 
 
 <img width="1120" height="445" alt="image" src="https://github.com/user-attachments/assets/a7f87b52-76a9-4b7d-bd4d-eedd987cb73d" />
+
+# Converting Senior Citizen Column and other Columns to appropriate Data types
+
+noticed that most of the data set were in text format except the Tenure, Monthly Charges and Total charges. Since SENIOR CITIZEN will need to be converted to yes/no. I changed the (0,1) to (No, Yes) and also the Tenure, Monthly and Total charges to numeric values.
+
+<img width="496" height="467" alt="image" src="https://github.com/user-attachments/assets/5d30ead1-4ede-459e-a994-a07f8bb4badb" />
