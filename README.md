@@ -40,3 +40,9 @@ During data cleaning using SQL queries to handle null values in Total Charges co
 # Checking for Duplicates Columns and Values
 
 Added an sql query to check for the customerID column for any reoccurring values and get rid of them because customerID must be unique in this case.
+
+# Cleaning Multiple Columns
+
+Added an SQL query that trim out extra space from all column in the telco dataset. 
+
+<img width="1120" height="445" alt="image" src="https://github.com/user-attachments/assets/a7f87b52-76a9-4b7d-bd4d-eedd987cb73d" />
