@@ -122,6 +122,7 @@ Analyzing the customers across Gender, Senior Citizen, Partner and Dependents sh
 Customers Without Dependents Drive Over 80% of Churn, this shows that subscribers without dependents (4,933) have a 31.3% churn rate (1,543 lost) and account for 82.6% of total company churn. Whereas, customers with dependents (2,110) show strong loyalty with only a 15.5% churn rate (326 lost), likely due to household reliance on shared internet and phone plans.
 I would recommend there should be a Senior focused Support and Loyalty tier by introducing simplified plan tiers, priority phone support, and targeted loyalty discounts for customers aged 65+ to bring their 41.7% churn rate closer to the non-senior baseline (23.6%). Also target Single & Non-Dependent subscribers with flexible Perks, since solo households represent the largest share of churn (64.2% without partners; 82.6% without dependents),there should be an offer of personalized solo bundles, referral bonuses, or short-term contract incentives rather than relying solely on family plans.
 
+<img width="1232" height="462" alt="image" src="https://github.com/user-attachments/assets/ce704286-92e9-4941-91ec-f147f82be082" />
 
 # Customer Account Analysis
 
