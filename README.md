@@ -122,4 +122,19 @@ Analyzing the customers across Gender, Senior Citizen, Partner and Dependents sh
 Customers Without Dependents Drive Over 80% of Churn, this shows that subscribers without dependents (4,933) have a 31.3% churn rate (1,543 lost) and account for 82.6% of total company churn. Whereas, customers with dependents (2,110) show strong loyalty with only a 15.5% churn rate (326 lost), likely due to household reliance on shared internet and phone plans.
 I would recommend there should be a Senior focused Support and Loyalty tier by introducing simplified plan tiers, priority phone support, and targeted loyalty discounts for customers aged 65+ to bring their 41.7% churn rate closer to the non-senior baseline (23.6%). Also target Single & Non-Dependent subscribers with flexible Perks, since solo households represent the largest share of churn (64.2% without partners; 82.6% without dependents),there should be an offer of personalized solo bundles, referral bonuses, or short-term contract incentives rather than relying solely on family plans.
 
+
+# Customer Account Analysis
+
+An evaluation of customer account attributes across Tenure Group, Contract Type, Paperless Billing, and Payment Method highlights the strongest behavioral predictors of customer attrition (out of 7,043 total customers, with 1,869 churned and 5,174 retained)
+
+Key Insights from the Visuals
+
+• First-Year Customers Face the Highest Attrition Risk: Nearly half (47.4%) of Short-tenure customers (0–12 months) leave the company, accounting for 55.48% of all churn (1,037 lost). Once customers pass the two-year mark (Long tenure), their churn rate drops sharply to 14.0%, proving that retention strengthens significantly over time.
+• Month-to-Month Contracts Drive Nearly 90% of Churn: Customers on Monthly contracts (3,875) churn at 42.7% (1,655 lost) and represent 88.55% of total company churn. In contrast, long-term commitments drastically stabilize retention, with Annually (11.3%) and Biennially (2.8%) contracts showing minimal attrition.
+• Electronic Check Users Churn at Over Double the Rate of Auto-Pay Users: Subscribers paying via Electronic check (2,365) experience a 45.3% churn rate (1,071 lost), making up 57.30% of all churned customers. Customers enrolled in automatic payments—Bank transfer (16.7%) and Credit card (15.2%)—demonstrate much stronger retention.
+• Paperless Billing Correlates with Higher Turnover: Customers using Paperless billing (4,171) churn at 33.6% (1,400 lost; 74.91% of all churn), more than double the 16.3% churn rate of customers receiving traditional paper bills (2,872). This likely overlaps with month-to-month and electronic check users who engage digitally and switch providers more easily.
+I recommends a Strengthen First-Year Onboarding (0–12 Months): Implement proactive check-ins, welcome perks, and milestone rewards during a customer's first 90 to 180 days to reduce the 47.4% early-tenure drop-off.
+• Incentivize Upgrades from Monthly to Annual Contracts: Target high-risk Monthly subscribers (88.55% of churn) with discounted rate locks, free add-on months, or waived upgrade fees when switching to Annual or Biennial plans.
+• Migrate Electronic Check Users to Automatic Payments: Audit the Electronic check payment experience for friction or billing surprises, and offer small monthly bill credits or loyalty points to encourage customers to switch to Automatic Bank Transfer or Credit Card payments.
+
 <img width="1015" height="463" alt="image" src="https://github.com/user-attachments/assets/6dcb8cbc-d436-4636-b2ea-0dc5baff80df" />
