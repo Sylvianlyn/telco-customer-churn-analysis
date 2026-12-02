@@ -91,10 +91,19 @@ The analysis was conducted using MySQL queries, including:
 
 # Data Analysis
 
-In this data interpretation “NO” means customer “Stayed” while “YES” means “Churn/Leave” and deriving Insights on this dataset was performed using MYSQL queries and excel for the dashboard. 
+In this data interpretation for overall chun, it is important to know that “NO” means customer “Stayed” while “YES” means “Churn/Leave” and deriving Insights on this dataset was performed using MYSQL queries and excel for the dashboard. 
 
 <img width="510" height="503" alt="image" src="https://github.com/user-attachments/assets/55bf0d29-dc6b-4c65-b5c1-82f68709d39c" />
 
 The query above shows total customers that left (1869/26.5%) and stayed (5174/73.5%) with their irrespective churn rate. while the image below shows the data visualization. 
 
 <img width="944" height="449" alt="image" src="https://github.com/user-attachments/assets/17385d8e-be9b-4354-b59b-162004b44c3f" />
+
+From the chat above we noticed that new customers have a higher tendency to leave, and churn decreases over time as the customers tenure with the company increases. This finding suggests that customer loyalty tends to strengthen over the course of their relationship within telecommunications company. I suggest that the company should focus on implementing targeted retention efforts for new customers to reduce churn and enhance customer satisfaction during the early stages of their service subscription.
+
+
+
+# Tenure Distribution for Churned and Stayed Customers
+
+<img width="792" height="361" alt="image" src="https://github.com/user-attachments/assets/b4f99286-62ce-4a2a-9ce1-5057f8875615" />
+
