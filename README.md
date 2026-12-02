@@ -99,11 +99,14 @@ The query above shows total customers that left (1869/26.5%) and stayed (5174/73
 
 <img width="944" height="449" alt="image" src="https://github.com/user-attachments/assets/17385d8e-be9b-4354-b59b-162004b44c3f" />
 
-From the chat above we noticed that new customers have a higher tendency to leave, and churn decreases over time as the customers tenure with the company increases. This finding suggests that customer loyalty tends to strengthen over the course of their relationship within telecommunications company. I suggest that the company should focus on implementing targeted retention efforts for new customers to reduce churn and enhance customer satisfaction during the early stages of their service subscription.
-
-
-
-# Tenure Distribution for Churned and Stayed Customers
+# TenureGroup Distribution for Churned and Stayed Customers
 
 <img width="792" height="361" alt="image" src="https://github.com/user-attachments/assets/b4f99286-62ce-4a2a-9ce1-5057f8875615" />
 
+From the chat above we noticed that new customers have a higher tendency to leave, and churn decreases over time as the customers tenure with the company increases. This finding suggests that customer loyalty tends to strengthen over the course of their relationship within telecommunications company. I suggest that the company should focus on implementing targeted retention efforts for new customers to reduce churn and enhance customer satisfaction during the early stages of their service subscription.
+
+# Customer Distribution By  Churned Vs Stayed Customers
+
+I identified female customers were 3,483, 2544 retained while 939 churned and among Male customers were 3,549, 2619 retained and 930 churned. indicating that the customer population and number of churned customers was relatively similar across genders, whereas its shows that long tenure customers represented the largest retained customer group for both genders, with female and male retained customers of 1632 and 1663 respectively across long tenure. I would recommend the importance of early customer engagement and retention strategies to reduce churn and build long term customer loyalty knowing that short tenure customer recorded the highest number of churn cases for both gender.
+
+<img width="873" height="386" alt="image" src="https://github.com/user-attachments/assets/1fbab2db-e722-4593-a7bc-ae42b98d3eec" />
