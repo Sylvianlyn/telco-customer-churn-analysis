@@ -1,4 +1,14 @@
--- 1. Customers who left / churned and Stayed
+-- After Cleaning our data we need to confirm our total customers uploaded
+-- Verifying my clean telco table
+SELECT *
+  FROM clean_telco;
+
+-- Checking for total customers available
+
+SELECT COUNT(*) AS total_customers
+FROM clean_telco;
+
+-- Which Customers who left / churned and Stayed
 
 SELECT Churn,
 COUNT(*) AS Total_customers
@@ -45,7 +55,7 @@ SELECT 'No' AS `CHURN`,
 COUNT(Churn) AS `Count of Churn`,
 CONCAT(ROUND(COUNT(Churn) * 100 /
 ( SELECT COUNT(CHURN) FROM clean_telco), 
-1), '%') AS pct_rate 
+1), '%') AS Churn_Rate 
 FROM clean_telco
 WHERE Churn = 'No'
 
