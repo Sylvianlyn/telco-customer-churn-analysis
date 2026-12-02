@@ -139,3 +139,13 @@ I recommends a Strengthen First-Year Onboarding (0–12 Months): Implement proac
 • Migrate Electronic Check Users to Automatic Payments: Audit the Electronic check payment experience for friction or billing surprises, and offer small monthly bill credits or loyalty points to encourage customers to switch to Automatic Bank Transfer or Credit Card payments.
 
 <img width="1015" height="463" alt="image" src="https://github.com/user-attachments/assets/6dcb8cbc-d436-4636-b2ea-0dc5baff80df" />
+
+# Service Churn Analysi
+
+This is an analysis of subscribed services across Phone Service, Internet Service, Tech Support, Online Security, Streaming Movies and Streaming Tv reveals critical retention drivers tied to service quality and protective ass ons. The Fiber Optic Internet Is the first Service Driver of Churn. Customers who subscribed to Fiber optic internet (3,096) leaves at an alarming 41.9% (1,297 lost), accounting for 69.4% of all company churn. By contrast, DSL users (2,421) churn at less than half that rate (19.0%), and customers without internet service rarely leave (7.4%). This strongly points to pricing dissatisfaction, service reliability issues, or aggressive competitor offers in the fiber optic tier.
+Also the lack of Tech Support & Online Security triples Churn risk: Among internet subscribers, those without Online Security (41.8% churn; 78.2% of all churn) or without Tech Support (41.6% churn; 77.4% of all churn) leave at nearly three times the rate of customers who have these add-ons (14.6% and 15.2% respectively). Protective and support services act as major retention anchors.
+The Phone Service & Streaming have minimal differentiation: Phone Service status shows virtually no impact on churn (26.7% with phone vs. 24.9% without). Similarly, Streaming TV (30.1% with vs. 33.5% without) and Streaming Movies (29.9% with vs. 33.7% without) show only a slight (~3.5%) retention improvement when bundled, making them far weaker retention tools than security or tech support.
+I recommend an audit Fiber Optic Pricing and Network Reliability: Investigate service outages, speed throttling, and monthly pricing for Fiber optic customers (69.4% of total churn) to ensure pricing aligns with perceived value.
+Secondly, bundle free or discounted Security & Tech Support should be encouraged. Offer Online Security and Tech Support free for the first 3–6 months—or bundle them directly into Fiber optic plans—to reduce churn from ~41.7% down toward the ~15% benchmark seen among protected subscribers.
+
+<img width="1282" height="461" alt="image" src="https://github.com/user-attachments/assets/0a28c2d1-25a5-4af6-845a-e93242e5ca95" />
