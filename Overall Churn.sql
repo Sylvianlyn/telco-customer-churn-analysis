@@ -1,7 +1,9 @@
 -- After Cleaning our data we need to confirm our total customers uploaded
 -- Verifying my clean telco table
+
 SELECT *
   FROM clean_telco;
+
 
 -- Checking for total customers available
 
@@ -58,7 +60,6 @@ CONCAT(ROUND(COUNT(Churn) * 100 /
 1), '%') AS Churn_Rate 
 FROM clean_telco
 WHERE Churn = 'No'
-
 UNION ALL
 SELECT 'Yes' AS `CHURN`,
 COUNT(Churn) AS `Count of Churn`,
