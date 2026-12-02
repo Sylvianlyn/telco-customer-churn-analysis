@@ -93,3 +93,8 @@ The analysis was conducted using MySQL queries, including:
 
 In this data interpretation “NO” means customer “Stayed” while “YES” means “Churn/Leave” and deriving Insights on this dataset was performed using MYSQL queries and excel for the dashboard. 
 
+<img width="510" height="503" alt="image" src="https://github.com/user-attachments/assets/55bf0d29-dc6b-4c65-b5c1-82f68709d39c" />
+
+The query above shows total customers that left (1869/26.5%) and stayed (5174/73.5%) with their irrespective churn rate. while the image below shows the data visualization. 
+
+<img width="944" height="449" alt="image" src="https://github.com/user-attachments/assets/17385d8e-be9b-4354-b59b-162004b44c3f" />
