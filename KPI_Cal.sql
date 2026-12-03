@@ -17,4 +17,4 @@ ROUND(AVG(IF
 (Churn = 'No', MonthlyCharges, NULL)), 
 2) AS avg_monthcharges_stayed
 FROM clean_telco
-WHERE TotalCharges > 0.00;
+WHERE TotalCharges >= 0.00;
