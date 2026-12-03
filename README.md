@@ -73,7 +73,7 @@ EDA techniques are applied to gain insights into the dataset, identify patterns,
 
 # Descriptive Statistics Analysis
 
-For a better understanding of the data distribution, i performed a descriptive summary statistics for numerical columns using MYSQL query. Since the Total Charges column is a numerical column, i replace it with 0 so has to help my calculation rather than deleting it and reducing my rows. The zero used is an assumed value based on the customers' zero tenure, and not as an independently verified billing amount. the query code  for the image below can be obtained from descriptive statistics.sql file.
+For a better understanding of the data distribution, i performed a descriptive summary statistics for numerical columns using MYSQL query. Since the Total Charges column is a numerical column, i replace it with 0 so has to help my calculation rather than deleting it and reducing my rows. The zero used is an assumed value based on the customers' zero tenure, and not as an independently verified billing amount. The full query code for the image below can be obtained from descriptive statistics.sql file.
 
 <img width="541" height="317" alt="image" src="https://github.com/user-attachments/assets/4319e7a4-2116-47d3-9603-32c83651f4dc" />
 
@@ -103,7 +103,7 @@ The query above shows total customers that left (1869/26.5%) and stayed (5174/73
 
 <img width="507" height="508" alt="image" src="https://github.com/user-attachments/assets/240ac660-b8c1-411e-8eef-e8fe88110992" />
 
-<img width="792" height="361" alt="image" src="https://github.com/user-attachments/assets/b4f99286-62ce-4a2a-9ce1-5057f8875615" />
+<img width="844" height="351" alt="image" src="https://github.com/user-attachments/assets/028cfc20-f608-4f6d-b614-db640b3adea0" />
 
 From the chat above we noticed that new customers have a higher tendency to leave, and churn decreases over time as the customers tenure with the company increases. This finding suggests that customer loyalty tends to strengthen over the course of their relationship within telecommunications company. I suggest that the company should focus on implementing targeted retention efforts for new customers to reduce churn and enhance customer satisfaction during the early stages of their service subscription. the screenshot query is just half of the query to get the whole query check tenure group dist.sql file
 
@@ -113,8 +113,7 @@ Using sql query I identified female customers were 3,483, 2544 retained while 93
 
 <img width="581" height="533" alt="image" src="https://github.com/user-attachments/assets/a91e19f8-8d4f-4a45-9e3e-e07d737b5ebb" />
 
-
-<img width="873" height="386" alt="image" src="https://github.com/user-attachments/assets/1fbab2db-e722-4593-a7bc-ae42b98d3eec" />
+<img width="871" height="407" alt="image" src="https://github.com/user-attachments/assets/271a2d98-55f6-4e3c-a60a-f1479a99a9a8" />
 
 # Demographic Analysis, Finding And Recommendation
 
