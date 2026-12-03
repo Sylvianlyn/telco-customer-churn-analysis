@@ -95,7 +95,7 @@ In this data interpretation for overall chun, it is important to know that “NO
 
 <img width="510" height="503" alt="image" src="https://github.com/user-attachments/assets/55bf0d29-dc6b-4c65-b5c1-82f68709d39c" />
 
-The query above shows total customers that left (1869/26.5%) and stayed (5174/73.5%) with their irrespective churn rate. while the image below shows the data visualization. 
+The query above shows total customers that left (1869/26.5%) and stayed (5174/73.5%) with their respective churn rate. while the image below shows the data visualization. 
 
 <img width="944" height="449" alt="image" src="https://github.com/user-attachments/assets/17385d8e-be9b-4354-b59b-162004b44c3f" />
 
@@ -118,7 +118,7 @@ Using sql query I identified female customers were 3,483, 2544 retained while 93
 
 # Demographic Analysis, Finding And Recommendation
 
-Analyzing the customers across Gender, Senior Citizen, Partner and Dependents shows clear behavioral differences in customer retention and churned where out of 7,043 total customers, only 1869 churned and 5174 stayed. Both groups leave at nearly identical rates (26.9% Female vs 26.2% Male), creating for 50.2% and 49.8% of total churn respectively. Retention strategies do not need to be checked by gender. while the Senior Citizens churn nearly double in rate. Although senior citizens represent a smaller portion of the customer base (1,142 vs. 5,901 non-seniors), they experience a 41.7% churn rate compared to 23.6% for non-senior citizens. There should be a dedicated onboarding, simplified billing, and accessible tech support for older subscribers represent a high-impact retention opportunity. Single customers are more likely to leave. customers without partners has (3,641) churn at 33.0% (1,200 lost), whereas customers with partners has (3,402) churn at only 19.7% (669 lost), single subscribers make up 64.2% of all churned customers.
+Analyzing the customers across Gender, Senior Citizen, Partner and Dependents shows clear behavioral differences in customer retention and churned where out of 7,043 total customers, only 1869 churned and 5174 stayed. Both groups leave at nearly identical rates (26.9% Female vs 26.2% Male), creating for 50.2% and 49.8% of total churn respectively. Retention strategies do not need to be checked by gender. The Senior Citizens churn nearly double in rate. Although senior citizens represent a smaller portion of the customer base (1,142 vs. 5,901 non-seniors), they experience a 41.7% churn rate compared to 23.6% for non-senior citizens. I recommends that there should be a dedicated onboarding, simplified billing, and accessible tech support for older subscribers because they represent a high-impact retention opportunity. Also found at that Single customers are more likely to leave, that is customers without partners has (3,641) churn at 33.0% (1,200 lost), whereas customers with partners has (3,402) churn at only 19.7% (669 lost), single subscribers make up 64.2% of all churned customers.
 Customers Without Dependents Drive Over 80% of Churn, this shows that subscribers without dependents (4,933) have a 31.3% churn rate (1,543 lost) and account for 82.6% of total company churn. Whereas, customers with dependents (2,110) show strong loyalty with only a 15.5% churn rate (326 lost), likely due to household reliance on shared internet and phone plans.
 I would recommend there should be a Senior focused Support and Loyalty tier by introducing simplified plan tiers, priority phone support, and targeted loyalty discounts for customers aged 65+ to bring their 41.7% churn rate closer to the non-senior baseline (23.6%). Also target Single & Non-Dependent subscribers with flexible Perks, since solo households represent the largest share of churn (64.2% without partners; 82.6% without dependents),there should be an offer of personalized solo bundles, referral bonuses, or short-term contract incentives rather than relying solely on family plans.
 
@@ -154,3 +154,9 @@ Secondly, bundle free or discounted Security & Tech Support should be encouraged
 # Executive Summary OR Project Conclusion
 
 Across 7,043 customers, the overall churn rate stands at 26.54% (1,869 lost) while 73.46% (5,174) are retained. Combining insights across Demographics, Customer Account, and Services, the highest risk customer profile is a single, non-dependent subscriber on a month-to-month contract and in their first 12 months, and those paying via electronic check, and using Fiber optic internet without Tech Support or Online Security. Let focusing on retention budgets by converting Monthly and Electronic Check users to Annual AutoPay plans and bundling Tech Support and Online Security into Fiber optic packages will deliver the greatest reduction in customer Churned.
+
+# THE DASHBOARD
+
+<img width="1305" height="484" alt="image" src="https://github.com/user-attachments/assets/95f12a50-45e9-411f-8b4f-7e8899010596" />
+
+
