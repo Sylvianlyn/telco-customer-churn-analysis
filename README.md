@@ -74,13 +74,11 @@ noticed that most of the data set were in text format except the Tenure, Monthly
 
 The tenure column contains the number of months each client has stayed with them with the highest was 72 months. Added an IF query conditional statement, that grouped the months from 1–12 months as “Short”, 12–24 months as “Intermediate” and 24 months and above as “Long” And named the new column as Tenure Group. Note: Using If Conditional statement on sql, we need to disable the SQL Safe mode temporary then reset back after running our code. 
 
-
 <img width="962" height="504" alt="image" src="https://github.com/user-attachments/assets/c9640880-33d1-4d53-a16b-36192f4e0e1a" />
 
 # Updating Contract Column
 
 Change the Contract Column from  Month-month to 'Monthly', One year to 'Annually', Two year to 'Biannually' using the Replace query function in MYSQL. 
-
 
 <img width="1022" height="392" alt="image" src="https://github.com/user-attachments/assets/c7fb8d06-0016-4269-8a36-04ef9669aaa0" />
 
@@ -124,7 +122,6 @@ The query above shows total customers that left (1869/26.5%) and stayed (5174/73
 
 <img width="1249" height="514" alt="image" src="https://github.com/user-attachments/assets/21324a25-55bb-40b8-8b94-6a28fe986382" />
 
-
 # TenureGroup Distribution for Churned and Stayed Customers
 
 <img width="507" height="508" alt="image" src="https://github.com/user-attachments/assets/240ac660-b8c1-411e-8eef-e8fe88110992" />
@@ -141,7 +138,6 @@ Using sql query I identified female customers were 3,483, 2544 retained while 93
 
 <img width="891" height="430" alt="image" src="https://github.com/user-attachments/assets/df2fda90-faec-443a-a748-e6eaaf7b4094" />
 
-
 # Demographic Analysis, Finding And Recommendation
 
 Analyzing the customers across Gender, Senior Citizen, Partner and Dependents shows clear behavioral differences in customer retention and churned where out of 7,043 total customers, only 1869 churned and 5174 stayed. Both groups leave at nearly identical rates (26.9% Female vs 26.2% Male), creating for 50.2% and 49.8% of total churn respectively. Retention strategies do not need to be checked by gender. The Senior Citizens churn nearly double in rate. Although senior citizens represent a smaller portion of the customer base (1,142 vs. 5,901 non-seniors), they experience a 41.7% churn rate compared to 23.6% for non-senior citizens. I recommends that there should be a dedicated onboarding, simplified billing, and accessible tech support for older subscribers because they represent a high-impact retention opportunity. Also found at that Single customers are more likely to leave, that is customers without partners has (3,641) churn at 33.0% (1,200 lost), whereas customers with partners has (3,402) churn at only 19.7% (669 lost), single subscribers make up 64.2% of all churned customers.
@@ -149,7 +145,6 @@ Customers Without Dependents Drive Over 80% of Churn, this shows that subscriber
 I would recommend there should be a Senior focused Support and Loyalty tier by introducing simplified plan tiers, priority phone support, and targeted loyalty discounts for customers aged 65+ to bring their 41.7% churn rate closer to the non-senior baseline (23.6%). Also target Single & Non-Dependent subscribers with flexible Perks, since solo households represent the largest share of churn (64.2% without partners; 82.6% without dependents),there should be an offer of personalized solo bundles, referral bonuses, or short-term contract incentives rather than relying solely on family plans.
 
 <img width="1324" height="555" alt="image" src="https://github.com/user-attachments/assets/e8e757d6-52c9-46cc-bcf8-f83456403ce9" />
-
 
 # Customer Account Analysis, Finding And Recommendation
 
@@ -171,7 +166,6 @@ I recommends a Strengthen First-Year Onboarding (0–12 Months): Implement proac
 • Thirdly, Migrate Electronic Check Users to Automatic Payments: Audit the Electronic check payment experience for friction or billing surprises, and offer small monthly bill credits or loyalty points to encourage customers to switch to Automatic Bank Transfer or Credit Card payments.
 
 <img width="1324" height="557" alt="image" src="https://github.com/user-attachments/assets/3e62c933-2ed8-4ac4-9634-bcb03ef26ddc" />
-
 
 # Service Churn Analysis, Finding And Recommendation
 
@@ -202,4 +196,3 @@ Across 7,043 customers, the overall churn rate stands at 26.54% (1,869 lost) whi
 A one page Excel dashboard was developed to provide a visual representation of the analysis conducted. This is a combination of the overall churn KPIs and charts covering the Service Account, Customer Service and Demographics of the dataset. 
 
 <img width="1307" height="539" alt="image" src="https://github.com/user-attachments/assets/b7e07b19-662d-4621-bab3-593fd3626831" />
-
