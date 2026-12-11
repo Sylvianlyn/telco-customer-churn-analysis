@@ -6,21 +6,32 @@ A Telco Customer Churn Analysis project that explores customer churn and retenti
 # Introduction
 
 Customer retention is an important factor in the success of any telecommunications business and understanding why customers leaves, helps businesses and stakeholders to identify the potential risks, improve customer satisfaction, and develop effective retention strategies.
-The dataset contains information about Customers who left within the last month and the column is called Churn.
-• Services that each customer has signed up for like phone, multiple lines, internet, online security, online backup, device protection, tech support, and streaming TV and movies.
-• Customer account information on how long they have been a customer, what is their contract, payment method, paperless billing, monthly charges, and total charges for each customers.
-• Demographic info about customers, gender, age range, and if they have partners and dependents. 
+This dataset contains information about Customers who left within the last month and the column is called Churn.
+
+• It also contains Services that each customer has signed up for like phone, multiple lines, internet, online security, online backup, device protection, tech support, and streaming TV and movies.
+
+• And Customer Account information on how long they have been a customer, what is their contract, payment method, paperless billing, monthly charges, and total charges for each customers.
+
+• Finally, Demographic information about customers, gender, age range, and if they have partners and dependents. 
+
 This project explores customer churn and its analysis focuses on customer demographics, account information, subscribed services, contract types, payment methods, tenure, and monthly charges to identify patterns associated with customer churn.
 
 # Objectives
 
 The objectives of this project are to: Examine the overall customer churn and retention rates.
+
 •	Identify customer groups with higher churn rates.
+
 •	Investigate the relationship between contract types and customer churn.
+
 •	Analyse churn patterns across payment methods and subscribed services.
+
 •	Explore how customer tenure relates to churn.
+
 •	Compare the average monthly charges of churned and retained customers.
+
 •	Present key findings through Excel dashboard.
+
 •	Provide data-driven recommendations that could help improve customer retention.
 
 # Dataset Source
@@ -83,13 +94,21 @@ For a better understanding of the data distribution, i performed a descriptive s
 # SQL Analysis
 
 The analysis was conducted using MySQL queries, including:
+
 •	SELECT and WHERE for data retrieval and filtering.
+
 •	COUNT() and SUM() for customer counts.
+
 •	AVG() for average monthly and total charges.
+
 •	GROUP BY for segment-based analysis.
+
 •	ORDER BY for sorting analytical results.
+
 •	IF() for conditional calculations.
+
 •	ROUND() for numerical presentation.
+
 •	Subqueries and aggregate functions for percentage calculations.
 
 # Data Analysis
@@ -100,23 +119,25 @@ In this data interpretation for overall chun, it is important to know that “NO
 
 The query above shows total customers that left (1869/26.5%) and stayed (5174/73.5%) with their respective churn rate. while the image below shows the data visualization. 
 
-<img width="944" height="449" alt="image" src="https://github.com/user-attachments/assets/17385d8e-be9b-4354-b59b-162004b44c3f" />
+<img width="1249" height="514" alt="image" src="https://github.com/user-attachments/assets/21324a25-55bb-40b8-8b94-6a28fe986382" />
+
 
 # TenureGroup Distribution for Churned and Stayed Customers
 
 <img width="507" height="508" alt="image" src="https://github.com/user-attachments/assets/240ac660-b8c1-411e-8eef-e8fe88110992" />
 
-<img width="844" height="351" alt="image" src="https://github.com/user-attachments/assets/028cfc20-f608-4f6d-b614-db640b3adea0" />
+<img width="886" height="412" alt="image" src="https://github.com/user-attachments/assets/5e78be60-aa15-43d3-a535-e51be5c28a86" />
 
 From the chat above we noticed that new customers have a higher tendency to leave, and churn decreases over time as the customers tenure with the company increases. This finding suggests that customer loyalty tends to strengthen over the course of their relationship within telecommunications company. I suggest that the company should focus on implementing targeted retention efforts for new customers to reduce churn and enhance customer satisfaction during the early stages of their service subscription. the screenshot query is just half of the query to get the whole query check tenure group dist.sql file
 
 # Gender Tenure Group Distribution By Churned Vs Stayed Customers
 
-Using sql query I identified female customers were 3,483, 2544 retained while 939 churned and among Male customers were 3,549, 2619 retained and 930 churned. indicating that the customer population and number of churned customers was relatively similar across genders, whereas its shows that long tenure customers represented the largest retained customer group for both genders, with female and male retained customers of 1632 and 1663 respectively across long tenure. I would recommend the importance of early customer engagement and retention strategies to reduce churn and build long term customer loyalty knowing that short tenure customer recorded the highest number of churn cases for both gender. the screenshot query is just half of the query to get the whole query check gender tenure dist.sql file
+Using sql query I identified female customers were 3,483, 2544 retained while 939 churned and among Male customers were 3,549, 2619 retained and 930 churned. This is indicating that the customer population and number of churned customers was relatively similar across genders, whereas its shows that long tenure customers represented the largest retained customer group for both genders, with female and male retained customers of 1632 and 1663 respectively across long tenure. I would recommend the importance of early customer engagement and retention strategies to reduce churn and build long term customer loyalty knowing that short tenure customer recorded the highest number of churn cases for both gender. the screenshot query is just half of the query to get the whole query check gender tenure dist.sql file
 
 <img width="581" height="533" alt="image" src="https://github.com/user-attachments/assets/a91e19f8-8d4f-4a45-9e3e-e07d737b5ebb" />
 
-<img width="871" height="407" alt="image" src="https://github.com/user-attachments/assets/271a2d98-55f6-4e3c-a60a-f1479a99a9a8" />
+<img width="891" height="430" alt="image" src="https://github.com/user-attachments/assets/df2fda90-faec-443a-a748-e6eaaf7b4094" />
+
 
 # Demographic Analysis, Finding And Recommendation
 
@@ -124,7 +145,8 @@ Analyzing the customers across Gender, Senior Citizen, Partner and Dependents sh
 Customers Without Dependents Drive Over 80% of Churn, this shows that subscribers without dependents (4,933) have a 31.3% churn rate (1,543 lost) and account for 82.6% of total company churn. Whereas, customers with dependents (2,110) show strong loyalty with only a 15.5% churn rate (326 lost), likely due to household reliance on shared internet and phone plans.
 I would recommend there should be a Senior focused Support and Loyalty tier by introducing simplified plan tiers, priority phone support, and targeted loyalty discounts for customers aged 65+ to bring their 41.7% churn rate closer to the non-senior baseline (23.6%). Also target Single & Non-Dependent subscribers with flexible Perks, since solo households represent the largest share of churn (64.2% without partners; 82.6% without dependents),there should be an offer of personalized solo bundles, referral bonuses, or short-term contract incentives rather than relying solely on family plans.
 
-<img width="1232" height="462" alt="image" src="https://github.com/user-attachments/assets/ce704286-92e9-4941-91ec-f147f82be082" />
+<img width="1324" height="555" alt="image" src="https://github.com/user-attachments/assets/e8e757d6-52c9-46cc-bcf8-f83456403ce9" />
+
 
 # Customer Account Analysis, Finding And Recommendation
 
@@ -133,25 +155,40 @@ An evaluation of customer account attributes across Tenure Group, Contract Type,
 Key Insights from the Visuals
 
 • First-Year Customers Face the Highest Attrition Risk: Nearly half (47.4%) of Short-tenure customers (0–12 months) leave the company, accounting for 55.48% of all churn (1,037 lost). Once customers pass the two-year mark (Long tenure), their churn rate drops sharply to 14.0%, proving that retention strengthens significantly over time.
-• Month-to-Month Contracts Drive Nearly 90% of Churn: Customers on Monthly contracts (3,875) churn at 42.7% (1,655 lost) and represent 88.55% of total company churn. In contrast, long-term commitments drastically stabilize retention, with Annually (11.3%) and Biennially (2.8%) contracts showing minimal attrition.
-• Electronic Check Users Churn at Over Double the Rate of Auto-Pay Users: Subscribers paying via Electronic check (2,365) experience a 45.3% churn rate (1,071 lost), making up 57.30% of all churned customers. Customers enrolled in automatic payments—Bank transfer (16.7%) and Credit card (15.2%)—demonstrate much stronger retention.
-• Paperless Billing Correlates with Higher Turnover: Customers using Paperless billing (4,171) churn at 33.6% (1,400 lost; 74.91% of all churn), more than double the 16.3% churn rate of customers receiving traditional paper bills (2,872). This likely overlaps with month-to-month and electronic check users who engage digitally and switch providers more easily.
-I recommends a Strengthen First-Year Onboarding (0–12 Months): Implement proactive check-ins, welcome perks, and milestone rewards during a customer's first 90 to 180 days to reduce the 47.4% early-tenure drop-off.
-• Incentivize Upgrades from Monthly to Annual Contracts: Target high-risk Monthly subscribers (88.55% of churn) with discounted rate locks, free add-on months, or waived upgrade fees when switching to Annual or Biennial plans.
-• Migrate Electronic Check Users to Automatic Payments: Audit the Electronic check payment experience for friction or billing surprises, and offer small monthly bill credits or loyalty points to encourage customers to switch to Automatic Bank Transfer or Credit Card payments.
 
-<img width="1015" height="463" alt="image" src="https://github.com/user-attachments/assets/6dcb8cbc-d436-4636-b2ea-0dc5baff80df" />
+• Month-to-Month Contracts Drive Nearly 90% of Churn: Customers on Monthly contracts (3,875) churn at 42.7% (1,655 lost) and represent 88.55% of total company churn. In contrast, long-term commitments drastically stabilize retention, with Annually (11.3%) and Biennially (2.8%) contracts showing minimal attrition.
+
+• Electronic Check Users Churn at Over Double the Rate of Auto-Pay Users: Subscribers paying via Electronic check (2,365) experience a 45.3% churn rate (1,071 lost), making up 57.30% of all churned customers. Customers enrolled in automatic payments—Bank transfer (16.7%) and Credit card (15.2%)—demonstrate much stronger retention.
+
+• Paperless Billing Correlates with Higher Turnover: Customers using Paperless billing (4,171) churn at 33.6% (1,400 lost; 74.91% of all churn), more than double the 16.3% churn rate of customers receiving traditional paper bills (2,872). This likely overlaps with month-to-month and electronic check users who engage digitally and switch providers more easily.
+
+I recommends a Strengthen First-Year Onboarding (0–12 Months): Implement proactive check-ins, welcome perks, and milestone rewards during a customer's first 90 to 180 days to reduce the 47.4% early-tenure drop-off.
+
+• Secondly, Incentivize Upgrades from Monthly to Annual Contracts: Target high-risk Monthly subscribers (88.55% of churn) with discounted rate locks, free add-on months, or waived upgrade fees when switching to Annual or Biennial plans.
+• Thirdly, Migrate Electronic Check Users to Automatic Payments: Audit the Electronic check payment experience for friction or billing surprises, and offer small monthly bill credits or loyalty points to encourage customers to switch to Automatic Bank Transfer or Credit Card payments.
+
+<img width="1324" height="557" alt="image" src="https://github.com/user-attachments/assets/3e62c933-2ed8-4ac4-9634-bcb03ef26ddc" />
+
 
 # Service Churn Analysis, Finding And Recommendation
 
-This is an analysis of subscribed services across Phone Service, Internet Service, Tech Support, Online Security, Streaming Movies and Streaming Tv reveals critical retention drivers tied to service quality and protective ass ons. The Fiber Optic Internet Is the first Service Driver of Churn. Customers who subscribed to Fiber optic internet (3,096) leaves at an alarming 41.9% (1,297 lost), accounting for 69.4% of all company churn. By contrast, DSL users (2,421) churn at less than half that rate (19.0%), and customers without internet service rarely leave (7.4%). This strongly points to pricing dissatisfaction, service reliability issues, or aggressive competitor offers in the fiber optic tier.
+This is an analysis of subscribed services across Phone Service, Internet Service, Tech Support, Online Security, Streaming Movies and Streaming Tv reveals critical retention drivers tied to service quality and protective ass ons.
+
+Key Insights from the Visuals
+
+The Fiber Optic Internet Is the first Service Driver of Churn. Customers who subscribed to Fiber optic internet (3,096) leaves at an alarming 41.9% (1,297 lost), accounting for 69.4% of all company churn. By contrast, DSL users (2,421) churn at less than half that rate (19.0%), and customers without internet service rarely leave (7.4%). This strongly points to pricing dissatisfaction, service reliability issues, or aggressive competitor offers in the fiber optic tier.
+
 Also the lack of Tech Support & Online Security triples Churn risk: Among internet subscribers, those without Online Security (41.8% churn; 78.2% of all churn) or without Tech Support (41.6% churn; 77.4% of all churn) leave at nearly three times the rate of customers who have these add-ons (14.6% and 15.2% respectively). Protective and support services act as major retention anchors.
+
 The Phone Service & Streaming have minimal differentiation: Phone Service status shows virtually no impact on churn (26.7% with phone vs. 24.9% without). Similarly, Streaming TV (30.1% with vs. 33.5% without) and Streaming Movies (29.9% with vs. 33.7% without) show only a slight (~3.5%) retention improvement when bundled, making them far weaker retention tools than security or tech support.
+
+## Recommendation
+
 I recommend an audit Fiber Optic Pricing and Network Reliability: Investigate service outages, speed throttling, and monthly pricing for Fiber optic customers (69.4% of total churn) to ensure pricing aligns with perceived value.
+
 Secondly, bundle free or discounted Security & Tech Support should be encouraged. Offer Online Security and Tech Support free for the first 3–6 months—or bundle them directly into Fiber optic plans—to reduce churn from ~41.7% down toward the ~15% benchmark seen among protected subscribers.
 
-<img width="1282" height="461" alt="image" src="https://github.com/user-attachments/assets/0a28c2d1-25a5-4af6-845a-e93242e5ca95" />
-
+<img width="1328" height="560" alt="image" src="https://github.com/user-attachments/assets/553543b2-0cd0-42c7-9794-708a18b119d1" />
 
 # Executive Summary OR Project Conclusion
 
@@ -159,6 +196,7 @@ Across 7,043 customers, the overall churn rate stands at 26.54% (1,869 lost) whi
 
 # THE DASHBOARD
 
-<img width="1305" height="484" alt="image" src="https://github.com/user-attachments/assets/95f12a50-45e9-411f-8b4f-7e8899010596" />
+A one page Excel dashboard was developed to provide a visual representation of the analysis conducted. This is a combination of the overall churn KPIs and charts covering the Service Account, Customer Service and Demographics of the dataset. 
 
+<img width="1307" height="539" alt="image" src="https://github.com/user-attachments/assets/b7e07b19-662d-4621-bab3-593fd3626831" />
 
