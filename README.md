@@ -41,6 +41,8 @@ The dataset is a CSV file which contains a table entailing 7043 rows and 21 colu
 ## TOOL: Microsoft Excel: 
 https://github.com/Sylvianlyn/telco-customer-churn-analysis/blob/main/Sylvia_Telecom%20SQL%20Project.xlsx
 
+## SQL: https://github.com/Sylvianlyn/telco-customer-churn-analysis/blob/main/Telcom_Cust_%20Sylvia_SQLProject.sql
+
 # Data Cleaning And Preparation
 
 My data preparation was performed in MYSQL with the following steps below.
