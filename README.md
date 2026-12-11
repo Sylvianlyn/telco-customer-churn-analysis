@@ -38,8 +38,8 @@ The objectives of this project are to: Examine the overall customer churn and re
 
 The dataset is a CSV file which contains a table entailing 7043 rows and 21 columns with a target variable, Churn, indicating whether a customer left the company (Yes) or remained with the company (No). The data was gotten from the Kaggle site https://www.kaggle.com/datasets/blastchar/telco-customer-churn
 
-## TOOL: Microsoft Excel
-https://github.com/Sylvianlyn/telco-customer-churn-analysis/blob/main/Sylvia_Edet%20SQL%20Projectt.xlsx
+## TOOL: Microsoft Excel: 
+https://github.com/Sylvianlyn/telco-customer-churn-analysis/blob/main/Sylvia_Telecom%20SQL%20Project.xlsx
 
 # Data Cleaning And Preparation
 
